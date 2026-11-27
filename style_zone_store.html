@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Style Zone — আধুনিক পোশাক, হুডি ও সোয়েটারের অনলাইন কালেকশন।">
+<meta name="theme-color" content="#111111">
+<title>Style Zone | Fashion Store</title>
+<style>
+:root{--ink:#111;--muted:#707070;--line:#e9e9e9;--paper:#fff;--soft:#f6f6f4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit}.top{background:#111;color:#fff;text-align:center;padding:9px 12px;font-size:12px;letter-spacing:.3px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:15px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-size:23px;font-weight:900;letter-spacing:1.5px}.logo span{font-weight:400}
+.links{display:flex;gap:22px;font-size:13px}.cartbtn,.primary,.secondary{border:0;cursor:pointer}.cartbtn{background:#111;color:#fff;padding:10px 14px;border-radius:3px;font-size:13px}
+.hero{background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.08)),url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1800&q=85') center/cover;min-height:470px;display:flex;align-items:center;color:#fff}
+.hero-inner{width:min(1180px,100%);margin:auto;padding:55px 24px}.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(38px,7vw,72px);line-height:1.06;max-width:620px;margin:15px 0}.hero p{max-width:440px;color:#eee;line-height:1.8;font-size:15px}.primary{display:inline-block;background:#fff;color:#111;padding:13px 22px;margin-top:13px;font-weight:750;font-size:13px}
+.wrap{max-width:1180px;margin:auto;padding:54px 20px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.section-head h2{font-size:27px;margin:0}.section-head p{color:var(--muted);font-size:13px;margin:6px 0 0}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.cat{background:var(--soft);padding:22px 15px;text-align:center;border:1px solid var(--line);font-weight:750}.cat small{display:block;color:var(--muted);font-weight:400;margin-top:5px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.filter{background:#fff;border:1px solid #ddd;padding:8px 13px;border-radius:30px;font-size:12px;cursor:pointer}.filter.active{background:#111;color:#fff;border-color:#111}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{border:1px solid var(--line);background:#fff;min-width:0}.product img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#eee}.pinfo{padding:13px}.tag{font-size:10px;color:#777;letter-spacing:1px;text-transform:uppercase}.pinfo h3{font-size:15px;margin:6px 0}.price{font-weight:800;font-size:15px}.pinfo p{font-size:12px;color:var(--muted);line-height:1.5;min-height:36px}.add{width:100%;background:#111;color:#fff;border:0;padding:11px;cursor:pointer;font-size:12px;font-weight:700}
+.note{background:#f5f5f2;padding:28px;margin-top:38px;display:flex;justify-content:space-between;gap:25px;align-items:center}.note h3{margin:0 0 7px}.note p{margin:0;color:#666;font-size:13px;line-height:1.7}.note a{white-space:nowrap;background:#111;color:#fff;padding:12px 16px;font-size:12px}
+footer{background:#111;color:#fff;padding:38px 20px}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot p{color:#bbb;font-size:12px;line-height:1.8}.foot a{color:#fff}
+.overlay{position:fixed;inset:0;background:#0008;z-index:9;display:none}.drawer{position:absolute;right:0;top:0;height:100%;width:min(420px,92vw);background:#fff;padding:22px;overflow:auto}.drawerhead{display:flex;justify-content:space-between;align-items:center}.close{border:0;background:none;font-size:25px;cursor:pointer}.cartline{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:14px 0;font-size:13px}.qty button{border:1px solid #ddd;background:#fff;padding:3px 8px}.total{display:flex;justify-content:space-between;font-weight:800;padding:18px 0}.checkout{width:100%;padding:14px;background:#111;color:#fff;border:0;font-weight:750;cursor:pointer}.empty{color:#777;text-align:center;padding:35px 0;font-size:14px}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr);gap:11px}.categories{grid-template-columns:repeat(2,1fr)}.hero{min-height:410px}.links{gap:11px}.links a:nth-child(n+3){display:none}.wrap{padding:40px 14px}.section-head h2{font-size:23px}.note{align-items:flex-start;flex-direction:column}}
+@media(max-width:380px){.logo{font-size:19px}.nav{padding:12px}.pinfo{padding:10px}.pinfo h3{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="top">নতুন কালেকশন এসেছে • সারা বাংলাদেশে অর্ডারের সুবিধা</div>
+<header><nav class="nav">
+<a class="logo" href="#">STYLE <span>ZONE</span></a>
+<div class="links"><a href="#home">হোম</a><a href="#collections">কালেকশন</a><a href="#products">পণ্য</a><a href="#contact">যোগাযোগ</a></div>
+<button class="cartbtn" onclick="toggleCart(true)">কার্ট (<span id="cartCount">0</span>)</button>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div class="eyebrow">EVERYDAY FASHION • NEW SEASON</div>
+<h1>আপনার স্টাইল,<br>আপনার পরিচয়।</h1>
+<p>হুডি, সোয়েটার ও দৈনন্দিন পোশাকের বাছাই করা কালেকশন। পছন্দের পোশাক বেছে নিন সহজেই।</p>
+<a class="primary" href="#products">কালেকশন দেখুন&nbsp; →</a>
+</div></section>
+<section class="wrap" id="collections">
+<div class="section-head"><div><h2>ক্যাটাগরি</h2><p>আপনার পছন্দের বিভাগটি বেছে নিন</p></div></div>
+<div class="categories">
+<a class="cat" href="#products" onclick="setFilter('সব')">সব পণ্য<small>All collection</small></a>
+<a class="cat" href="#products" onclick="setFilter('হুডি')">হুডি<small>Hoodies</small></a>
+<a class="cat" href="#products" onclick="setFilter('সোয়েটার')">সোয়েটার<small>Sweaters</small></a>
+<a class="cat" href="#products" onclick="setFilter('টি-শার্ট')">টি-শার্ট<small>T-shirts</small></a>
+</div>
+</section>
+<section class="wrap" id="products" style="padding-top:10px">
+<div class="section-head"><div><h2>জনপ্রিয় পণ্য</h2><p>নিচের নমুনা পণ্য ও দাম নিজের পণ্য দিয়ে বদলে নিন</p></div></div>
+<div class="filters">
+<button class="filter active" onclick="setFilter('সব')">সব</button><button class="filter" onclick="setFilter('হুডি')">হুডি</button><button class="filter" onclick="setFilter('সোয়েটার')">সোয়েটার</button><button class="filter" onclick="setFilter('টি-শার্ট')">টি-শার্ট</button>
+</div>
+<div class="grid" id="productGrid"></div>
+<div class="note"><div><h3>পছন্দের পোশাকটি অর্ডার করুন</h3><p>কার্টে পণ্য যোগ করে অর্ডার পাঠান। অর্ডারটি WhatsApp-এ পাঠানো যাবে।</p></div><a href="#contact">যোগাযোগ করুন →</a></div>
+</section>
+</main>
+<footer id="contact"><div class="foot">
+<div><div class="logo">STYLE ZONE</div><p>আপনার প্রতিদিনের ফ্যাশন গন্তব্য।<br>পোশাকের নতুন কালেকশন এখানে পাবেন।</p></div>
+<div><b>যোগাযোগ</b><p>WhatsApp অর্ডার: আপনার নম্বর যোগ করুন<br>Facebook: আপনার পেজের লিংক যোগ করুন<br>ডেলিভারি ও পেমেন্টের তথ্য অর্ডারের সময় নিশ্চিত করুন।</p></div>
+</div></footer>
+<div class="overlay" id="overlay" onclick="if(event.target===this)toggleCart(false)"><aside class="drawer">
+<div class="drawerhead"><h2>আপনার কার্ট</h2><button class="close" onclick="toggleCart(false)">×</button></div>
+<div id="cartItems"></div><div class="total"><span>মোট</span><span id="cartTotal">৳০</span></div>
+<button class="checkout" onclick="sendOrder()">WhatsApp-এ অর্ডার পাঠান</button>
+<p style="font-size:11px;color:#777;line-height:1.6">অর্ডার পাঠানোর আগে নিচের কোডে আপনার WhatsApp নম্বর বসাতে হবে। নম্বরটি দেশের কোডসহ লিখবেন, যেমন 8801XXXXXXXXX।</p>
+</aside></div>
+<script>
+// নিজের দোকানের তথ্য এখানে পরিবর্তন করুন।
+const STORE_NAME = "STYLE ZONE";
+const WHATSAPP_NUMBER = ""; // উদাহরণ: 8801XXXXXXXXX — নিজের নম্বর বসান
+const products = [
+ {id:1,name:"ক্লাসিক ব্ল্যাক হুডি",category:"হুডি",price:950,desc:"আরামদায়ক দৈনন্দিন স্টাইল",image:"https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=80"},
+ {id:2,name:"মিনিমাল সোয়েটার",category:"সোয়েটার",price:850,desc:"স্মার্ট ও সহজ লুক",image:"https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=700&q=80"},
+ {id:3,name:"ক্যাজুয়াল টি-শার্ট",category:"টি-শার্ট",price:450,desc:"প্রতিদিনের ব্যবহারের জন্য",image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80"},
+ {id:4,name:"স্ট্রিটওয়্যার হুডি",category:"হুডি",price:1050,desc:"ক্যাজুয়াল ও ট্রেন্ডি ডিজাইন",image:"https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=700&q=80"}
+];
+let cart=[];let currentFilter="সব";
+const money=n=>"৳"+Number(n).toLocaleString("bn-BD");
+function renderProducts(){document.getElementById("productGrid").innerHTML=products.filter(p=>currentFilter==="সব"||p.category===currentFilter).map(p=>`<article class="product"><img src="${p.image}" alt="${p.name}" loading="lazy"><div class="pinfo"><div class="tag">${p.category}</div><h3>${p.name}</h3><div class="price">${money(p.price)}</div><p>${p.desc}</p><button class="add" onclick="addToCart(${p.id})">কার্টে যোগ করুন</button></div></article>`).join("")}
+function setFilter(f){currentFilter=f;document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.textContent.trim()===(f==="সব"?"সব":f)));renderProducts()}
+function addToCart(id){let item=cart.find(x=>x.id===id);if(item)item.qty++;else cart.push({id,qty:1});renderCart();document.getElementById("cartCount").textContent=cart.reduce((s,x)=>s+x.qty,0)}
+function changeQty(id,delta){let item=cart.find(x=>x.id===id);if(item)item.qty+=delta;cart=cart.filter(x=>x.qty>0);renderCart();document.getElementById("cartCount").textContent=cart.reduce((s,x)=>s+x.qty,0)}
+function renderCart(){const el=document.getElementById("cartItems");if(!cart.length){el.innerHTML='<div class="empty">আপনার কার্ট এখন খালি।</div>';document.getElementById("cartTotal").textContent=money(0);return}el.innerHTML=cart.map(x=>{let p=products.find(p=>p.id===x.id);return `<div class="cartline"><div><b>${p.name}</b><br>${money(p.price)} × ${x.qty}</div><div class="qty"><button onclick="changeQty(${p.id},-1)">−</button> ${x.qty} <button onclick="changeQty(${p.id},1)">+</button></div></div>`}).join("");document.getElementById("cartTotal").textContent=money(cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0))}
+function toggleCart(open){document.getElementById("overlay").style.display=open?"block":"none";renderCart()}
+function sendOrder(){if(!cart.length){alert("আগে কার্টে পণ্য যোগ করুন।");return}if(!WHATSAPP_NUMBER){alert("অর্ডার চালু করতে HTML কোডে WHATSAPP_NUMBER-এ আপনার WhatsApp নম্বর বসাতে হবে।");return}let lines=cart.map(x=>{let p=products.find(p=>p.id===x.id);return `${p.name} — ${x.qty}টি — ${money(p.price*x.qty)}`});let total=cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0);let msg=`${STORE_NAME}-এ অর্ডার করতে চাই:\n${lines.join("\n")}\nমোট: ${money(total)}\n\nআমার নাম:\nঠিকানা:\nমোবাইল নম্বর:\nসাইজ/রং:`;window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank")}
+renderProducts();renderCart();
+</script>
+</body></html>
